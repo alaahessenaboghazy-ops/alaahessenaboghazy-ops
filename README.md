@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" alt="Alaa Hussein Abdelhamid — Electrical Power Engineering" width="100%" />
 </p>
 
-<img align="right" src="assets/alaa-profile.jpg" alt="Alaa Hussein at North Cairo Power Station" width="140" />
+<img align="right" src="assets/alaa-profile.jpg" alt="Alaa Hussein Abdelhamid" width="140" />
 
 ### Hi, I'm Alaa Hussein
 
@@ -11,8 +11,9 @@ My hands-on project work covers **lighting design (DIALux evo)**, **power distri
 
 - **Portfolio (English):** [alaahessenaboghazy-ops.github.io](https://alaahessenaboghazy-ops.github.io/)
 - **البورتفوليو (بالعربية):** [alaahessenaboghazy-ops.github.io/ar](https://alaahessenaboghazy-ops.github.io/ar/)
-- **LinkedIn:** [linkedin.com/in/alaa-hussein-657b172aa](https://www.linkedin.com/in/alaa-hussein-657b172aa)
-- **Email:** [alaahessenaboghazy@gmail.com](mailto:alaahessenaboghazy@gmail.com)
+- **Download CV (PDF):** [Alaa-Hussein-CV.pdf](https://alaahessenaboghazy-ops.github.io/assets/Alaa-Hussein-CV.pdf)
+- **Engineering Templates Repo:** [`electrical-engineering-toolkit`](https://github.com/alaahessenaboghazy-ops/electrical-engineering-toolkit)
+- **LinkedIn:** [linkedin.com/in/alaa-hussein-657b172aa](https://www.linkedin.com/in/alaa-hussein-657b172aa) · **Email:** [alaahessenaboghazy@gmail.com](mailto:alaahessenaboghazy@gmail.com)
 
 <br clear="right" />
 
@@ -22,19 +23,21 @@ My hands-on project work covers **lighting design (DIALux evo)**, **power distri
 
 | Project | Organization & Date | Scope & Tools |
 |---|---|---|
+| **4-Storey Dialysis Hospital Lighting** | Eduneers Internship · Jan – Feb 2026 | Modeled rooms across four floors in **DIALux evo**, selected luminaires, checked target illuminance levels, and produced 3D interior, floor-cutaway & exterior facade renders. |
+| **Residential Villa — Lighting & Distribution** | IEEE Al-Azhar · Feb – Apr 2026 | Indoor & exterior lighting design in **DIALux evo**, power distribution layouts & shop drawings in **AutoCAD**, load estimation, and **panel schedules**. |
 | **Solar PV Design & Simulation** | ETI & JetSolar · May 2026 | Modeled a **12 kWp** array (`24 × 500 Wp`) with a **10 kW** inverter in **PVsyst** (**21,988 kWh/year** simulated yield) + sized a **1.75 kWp** off-grid system with battery storage. |
-| **Residential Villa — Lighting & Distribution** | IEEE Al-Azhar · Feb – Apr 2026 | Indoor lighting design in **DIALux evo**, power distribution layouts & shop drawings in **AutoCAD**, load estimation, and **panel schedules**. |
-| **4-Storey Dialysis Hospital Lighting** | Eduneers Internship · Jan – Feb 2026 | Modeled hospital rooms across four floors in **DIALux evo**, selected luminaires, checked target illuminance levels, and contributed plans & results to the team report. |
 
 ---
 
-### Practical Training & Experience
+### Practical Training & Verified Credentials
 
 - **Summer Trainee — Cairo Electricity Production Company** *(Aug – Sep 2026)*  
   Completed **90 hours** of practical training in electrical machines, control methods, and protective devices at the **North Cairo Power Stations Training Center**.
 - **Classic Control & PLC — HA Consulting Group** *(Aug 2026)*  
   Studied classic control circuits and PLC fundamentals, including a site visit to **MAM** covering LV panels, circuit breakers, contactors, and VFDs.
-- **Workshops & Short Courses:**  
+- **Certificates & Workshops:**  
+  - **North Cairo Power Stations Training Center** — Summer Training Certificate *(2026)*  
+  - **IEEE Al-Azhar Student Branch** — Power Distribution Track Certificate *(Oct 2026)*  
   - **Dar Al-Kahrabaa** — Egyptian Universities Workshops, Season 4 *(Design, Shop Drawings & Tenders)*  
   - **Lucid Consultancy** — PLC Systems & Industrial Applications *(Feb 2026)*
 - **Leadership:** **URI Helwan** — HR Committee Member *(Feb – Sep 2024)*, **Best Leader** award.
@@ -62,7 +65,7 @@ Available for small and medium **lighting design**, **AutoCAD distribution draft
   &nbsp;·&nbsp;
   <a href="https://alaahessenaboghazy-ops.github.io/ar/"><strong>عرض البورتفوليو (AR)</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/alaa-hussein-657b172aa"><strong>LinkedIn</strong></a>
+  <a href="https://github.com/alaahessenaboghazy-ops/electrical-engineering-toolkit"><strong>Excel Toolkit Repo</strong></a>
   &nbsp;·&nbsp;
-  <a href="mailto:alaahessenaboghazy@gmail.com"><strong>Email</strong></a>
+  <a href="https://alaahessenaboghazy-ops.github.io/assets/Alaa-Hussein-CV.pdf"><strong>Download CV</strong></a>
 </p>
