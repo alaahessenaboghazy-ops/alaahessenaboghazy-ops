@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Alaa Hussein Abdelhamid — Electrical Power Engineering">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="60%" stop-color="#111c33"/>
+      <stop offset="100%" stop-color="#0e172a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="65%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#d4a017"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base card -->
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="17.25" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Top accent bar -->
+  <rect x="48" y="36" width="84" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- Subtle substation SLD vector artwork on right -->
+  <g transform="translate(830, 34)" fill="none" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- HV Busbar -->
+    <line x1="20" y1="26" x2="310" y2="26" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="3"/>
+    <text x="20" y="16" fill="#94a3b8" fill-opacity="0.55" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" stroke="none">66 kV BUS</text>
+
+    <!-- Feeder 1 -->
+    <line x1="85" y1="26" x2="85" y2="54"/>
+    <!-- Disconnector -->
+    <line x1="85" y1="54" x2="96" y2="68"/>
+    <line x1="85" y1="72" x2="85" y2="92"/>
+    <!-- Circuit Breaker -->
+    <rect x="75" y="92" width="20" height="20" rx="3" stroke="#d4a017" stroke-opacity="0.65"/>
+    <line x1="85" y1="112" x2="85" y2="132"/>
+    <!-- Power Transformer -->
+    <circle cx="85" cy="146" r="14"/>
+    <circle cx="85" cy="166" r="14" stroke="#d4a017" stroke-opacity="0.6"/>
+    <line x1="85" y1="180" x2="85" y2="200"/>
+
+    <!-- Feeder 2 -->
+    <line x1="230" y1="26" x2="230" y2="54"/>
+    <line x1="230" y1="54" x2="241" y2="68"/>
+    <line x1="230" y1="72" x2="230" y2="92"/>
+    <rect x="220" y="92" width="20" height="20" rx="3" stroke="#d4a017" stroke-opacity="0.65"/>
+    <line x1="230" y1="112" x2="230" y2="132"/>
+    <circle cx="230" cy="146" r="14"/>
+    <circle cx="230" cy="166" r="14" stroke="#d4a017" stroke-opacity="0.6"/>
+    <line x1="230" y1="180" x2="230" y2="200"/>
+
+    <!-- MV Busbar -->
+    <line x1="20" y1="200" x2="310" y2="200" stroke="#d4a017" stroke-opacity="0.45" stroke-width="3"/>
+    <text x="20" y="218" fill="#94a3b8" fill-opacity="0.55" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" stroke="none">11 kV BUS</text>
+
+    <!-- Protection tags -->
+    <text x="106" y="106" fill="#d4a017" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" stroke="none">52</text>
+    <text x="106" y="160" fill="#94a3b8" fill-opacity="0.6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" stroke="none">87T</text>
+    <text x="251" y="106" fill="#d4a017" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" stroke="none">50/51</text>
+  </g>
+
+  <!-- Typography -->
+  <text x="48" y="82" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2.2">ELECTRICAL POWER ENGINEERING · CAIRO, EGYPT</text>
+  <text x="48" y="138" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.8">Alaa Hussein Abdelhamid</text>
+  <text x="48" y="176" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400">Al-Azhar University (Class of 2029) · Focused on Substations &amp; Power System Protection</text>
+
+  <!-- Bottom tags -->
+  <g transform="translate(48, 206)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">
+    <rect x="0" y="0" width="124" height="32" rx="8" fill="#172554" stroke="#1e40af" stroke-width="1"/>
+    <text x="62" y="21" text-anchor="middle" fill="#93c5fd">DIALux evo</text>
+
+    <rect x="136" y="0" width="108" height="32" rx="8" fill="#172554" stroke="#1e40af" stroke-width="1"/>
+    <text x="190" y="21" text-anchor="middle" fill="#93c5fd">AutoCAD</text>
+
+    <rect x="256" y="0" width="96" height="32" rx="8" fill="#172554" stroke="#1e40af" stroke-width="1"/>
+    <text x="304" y="21" text-anchor="middle" fill="#93c5fd">PVsyst</text>
+
+    <rect x="364" y="0" width="156" height="32" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="442" y="21" text-anchor="middle" fill="#e2e8f0">Panel Schedules</text>
+
+    <rect x="532" y="0" width="176" height="32" rx="8" fill="#2a2210" stroke="#a16207" stroke-width="1"/>
+    <text x="620" y="21" text-anchor="middle" fill="#facc15">Substations Track</text>
+  </g>
+</svg>
